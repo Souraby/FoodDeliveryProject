@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Delivery</title>
+</head>
+<body>
+    <h1>Food Delivery Orders</h1>
+
+    <table border="1">
+        <tr>
+            <th>Customer</th>
+            <th>Restaurant</th>
+            <th>Food</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Status</th>
+        </tr>
+
+        {% for order in orders %}
+        <tr>
+            <td>{{ order.customer_name }}</td>
+            <td>{{ order.restaurant_name }}</td>
+            <td>{{ order.food_item }}</td>
+            <td>{{ order.quantity }}</td>
+            <td>{{ order.total_price }}</td>
+            <td>{{ order.order_status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
